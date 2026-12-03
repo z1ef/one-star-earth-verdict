@@ -10,6 +10,10 @@ planet, then spent the whole trip queuing behind locals who pay for
 water in sealed bottles while standing beside an entire ocean. The
 verdict is deadpan, in the voice of a real review site: one star,
 would not reincarnate here.
+
+Output contract: the review goes out verbatim — 213 characters,
+inside the 1-250 gate — written to entry.txt and printed to stdout,
+each ending with a single newline.
 """
 
 import os
